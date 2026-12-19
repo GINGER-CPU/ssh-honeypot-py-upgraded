@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and real data: never commit API keys or real captured logs
+.env
+*.env
+*.jsonl
+!examples/sample_events.jsonl
+host_key*
+reports/
